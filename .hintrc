@@ -1,0 +1,25 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "text-size-adjust",
+          "text-size-adjust: none",
+          "max-inline-size",
+          "max-block-size",
+          "-webkit-user-select",
+          "appearance",
+          "-moz-user-modify",
+          "-webkit-line-break",
+          "all",
+          "-webkit-user-select: auto",
+          "-webkit-user-drag"
+        ]
+      }
+    ]
+  }
+}
